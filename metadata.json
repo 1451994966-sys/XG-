@@ -1,0 +1,5 @@
+{
+  "name": "XG足球助手",
+  "description": "一款高性能的数据面板和 AI 助手，旨在帮助足球爱好者从 WhoScored 等来源查找和分析预期进球 (xG) 等进阶指标。",
+  "requestFramePermissions": []
+}
